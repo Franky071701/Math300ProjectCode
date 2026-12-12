@@ -1,0 +1,3 @@
+Location	Algorithm	Time (s)	Nodes Explored	Path Length
+Richland, Washington, USA	Dijkstra	0.0133	4534	74
+Richland, Washington, USA	Duan SSSP	0.0200	4534	74
