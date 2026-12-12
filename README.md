@@ -24,3 +24,11 @@ There are two ways to run a file
   ```
 ``python <filename>.py or python3 <filename>.py
   ```
+
+### References:
+[1] E. W. Dijkstra, Numer. Math., 1959. 
+[2] R. Duan et al., arXiv:2504.17033, 2025.
+
+### Author Contributions: Francisco Pineda Escalera (100%): Implemented Duan SSSP for 2D grids and OSMnx, updated benchmarks, resolved Overpass API caching, and authored report/poster (prior project provided Dijkstra and GIF scripts).
+
+### AI-Use Statement: Google Gemini and Copilot CLI were used for debugging implementations, resolving Overpass API timeouts, and LaTeX syntax/layout assistance
